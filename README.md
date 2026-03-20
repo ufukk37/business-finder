@@ -4,7 +4,7 @@ B2B satış destek aracı - Potansiyel müşterileri otomatik keşfedin.
 
 ## 🚀 Özellikler
 
-- ✅ **Kullanıcı Sistemi**: Kayıt/Giriş, JWT authentication
+- ✅ **Kullanıcı Sistemi**: Kayıt/Giriş
 - ✅ **Modern Dashboard**: İstatistikler ve hızlı erişim
 - ✅ **Harita Tabanlı Arama**: Leaflet harita, yarıçap seçimi
 - ✅ **Polygon Çizimi**: Harita üzerinden alan seçimi
@@ -15,11 +15,6 @@ B2B satış destek aracı - Potansiyel müşterileri otomatik keşfedin.
 - ✅ **Dinamik Arama Limiti**: 100 - 5000 arası
 - ✅ **Ücretsiz API**: OpenStreetMap/Nominatim (Google gerektirmez)
 
-## 📋 Gereksinimler
-
-- Python 3.10+ (3.13 dahil)
-- Node.js 18+
-- npm veya yarn
 
 ## 🛠️ Kurulum
 
@@ -77,18 +72,7 @@ Frontend: http://localhost:5173
 5. Haritadan konum veya alan belirle
 6. **Ara** butonuna tıkla
 7. **İşletmeler** sayfasından filtrele ve Excel'e aktar
-
-## 🔧 API Endpoints
-
-| Endpoint | Açıklama |
-|----------|----------|
-| POST /api/auth/register | Kayıt ol |
-| POST /api/auth/login | Giriş yap |
-| GET /api/auth/me | Kullanıcı bilgisi |
-| POST /api/search/ | İşletme ara |
-| GET /api/businesses/ | İşletme listesi |
-| GET /api/businesses/stats | İstatistikler |
-| GET /api/exports/download/{format} | Dışa aktar |
+   
 
 ## 📁 Proje Yapısı
 
